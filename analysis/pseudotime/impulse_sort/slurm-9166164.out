@@ -1,0 +1,64 @@
+[1] "JOB ID: 30"
+R version 4.0.5 (2021-03-31)
+Platform: x86_64-conda-linux-gnu (64-bit)
+Running under: Ubuntu 20.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /scratch3/mo/singlecell/sc_env/micromamba/envs/impulse_env/lib/libopenblasp-r0.3.27.so
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.0.5
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+2025-03-19 11:35:52.599189: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libcudart.so.11.0'; dlerror: libcudart.so.11.0: cannot open shared object file: No such file or directory
+2025-03-19 11:35:52.599233: I tensorflow/stream_executor/cuda/cudart_stub.cc:29] Ignore above cudart dlerror if you do not have a GPU set up on your machine.
+timecourse 30 is now running
+→ No noise variable is present so setting noise to 0.2
+2025-03-19 11:36:01.756960: W tensorflow/stream_executor/platform/default/dso_loader.cc:64] Could not load dynamic library 'libcuda.so.1'; dlerror: libcuda.so.1: cannot open shared object file: No such file or directory
+2025-03-19 11:36:01.756988: W tensorflow/stream_executor/cuda/cuda_driver.cc:269] failed call to cuInit: UNKNOWN ERROR (303)
+2025-03-19 11:36:01.757018: I tensorflow/stream_executor/cuda/cuda_diagnostics.cc:156] kernel driver does not appear to be running on this host (n0010): /proc/driver/nvidia/version does not exist
+2025-03-19 11:36:01.758004: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the following CPU instructions in performance-critical operations:  AVX2 FMA
+To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2025-03-19 11:36:01.771476: I tensorflow/compiler/mlir/mlir_graph_optimization_pass.cc:354] MLIR V1 optimization pass is not enabled
+Too few valid initializations for tc_id: 30, increasing initializations to 100
+→ No noise variable is present so setting noise to 0.2
+Too few valid initializations for tc_id: 30, increasing initializations to 200
+→ No noise variable is present so setting noise to 0.2
+Too few valid initializations for tc_id: 30, increasing initializations to 400
+→ No noise variable is present so setting noise to 0.2
+Too few valid initializations for tc_id: 30, increasing initializations to 800
+→ No noise variable is present so setting noise to 0.2
+→ No noise variable is present so setting noise to 0.2
+→ No noise variable is present so setting noise to 0.2
+→ No noise variable is present so setting noise to 0.2
+→ No noise variable is present so setting noise to 0.2
+→ No noise variable is present so setting noise to 0.2
+→ No noise variable is present so setting noise to 0.2
+→ No noise variable is present so setting noise to 0.2
+→ No noise variable is present so setting noise to 0.2
+→ No noise variable is present so setting noise to 0.2
+→ No noise variable is present so setting noise to 0.2
+→ No noise variable is present so setting noise to 0.2
+→ No noise variable is present so setting noise to 0.2
+→ No noise variable is present so setting noise to 0.2
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 9166164.0 ON n0010 CANCELLED AT 2025-03-19T12:29:46 ***
+slurmstepd: error: *** JOB 9166164 ON n0010 CANCELLED AT 2025-03-19T12:29:46 ***
